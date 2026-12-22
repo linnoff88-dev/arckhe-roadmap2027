@@ -41,14 +41,14 @@ class Dados(unittest.TestCase):
     def test_horizonte_2027_2028_2030_com_quem_previu(self):
         self.assertEqual([h["ano"] for h in HORIZONTE], ["2027", "2028", "2030"])
         for h in HORIZONTE:
-            self.assertTrue(h["previsoes"] and h["inema"] and h["voce"])
+            self.assertTrue(h["previsoes"] and h["arckhe"] and h["voce"])
             for quem, oque, url in h["previsoes"]:
                 self.assertTrue(quem and oque and url.startswith("https://"))
 
     def test_links_inema_sao_github_io(self):
         for e in ERAS:
-            for _, url in e["inema"]:
-                self.assertRegex(url, r"^https://inematds\.github\.io/")
+            for _, url in e["arckhe"]:
+                self.assertRegex(url, r"^https://linnoff88-dev\.github\.io/")
 
     def test_toda_fase_tem_pergunta_e_proximo(self):
         for e in ERAS:

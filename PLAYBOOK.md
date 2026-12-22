@@ -1,6 +1,6 @@
 # PLAYBOOK — Roadmap 2027, da pasta vazia ao kit funcionando
 
-Guia para quem não programa: https://inematds.github.io/roadmap2027/guia/ · Uso do kit: [README.md](README.md)
+Guia para quem não programa: https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/ · Uso do kit: [README.md](README.md)
 
 ## 1. O que você vai construir
 
@@ -42,7 +42,7 @@ roadmap2027/
 ### Passo 1 — A pasta e o pacote · 🧠 você
 
 ```bash
-mkdir -p ~/projetos/roadmap2027/kit ~/projetos/roadmap2027/tests && cd ~/projetos/roadmap2027
+mkdir -p ~/projetos/arckhe-roadmap2027/kit ~/projetos/arckhe-roadmap2027/tests && cd ~/projetos/roadmap2027
 touch kit/__init__.py
 ```
 
@@ -60,7 +60,7 @@ Arquivo completo no repo: [`kit/dados.py`](kit/dados.py) (194 linhas). A forma d
     "marcos": [("02/02/2025", "Andrej Karpathy dá nome ao vibe coding", "https://en.wikipedia.org/wiki/Vibe_coding"), ...],
     "pergunta": "Você já criou um site, sistema ou automação descrevendo o que queria em português, sem escrever o código?",
     "proximo": "Peça a um agente de código (Claude Code ou Codex) uma ferramenta pequena que você usaria amanhã, e confira o que ele fez.",
-    "inema": [("Vibe Coding na Prática (curso)", "https://inematds.github.io/vibe-coding/")],
+    "arckhe": [("Vibe Coding na Prática (curso)", "https://linnoff88-dev.github.io/arckhe-roadmap2027/vibe-coding/")],
 },
 ```
 
@@ -72,8 +72,8 @@ Prompt:
 ```
 Crie kit/dados.py com: ESCADA (AL1..AL6, AL6 = hipótese), ERAS (7 fases na ordem 2022, 2023, 2024, 2025, 2026,
 dez/2026, 2027?) com os campos id, ano, comando, verbo, hype, desejo, al, marcos (data, o quê, url https),
-pergunta (sim/não, sobre o que a pessoa já faz), proximo (uma ação concreta) e inema (nome, url github.io);
-HORIZONTE para 2027, 2028 e 2030 com previsoes (quem e quando, o quê, url), inema e voce; HOJE = "dez2026";
+pergunta (sim/não, sobre o que a pessoa já faz), proximo (uma ação concreta) e arckhe (nome, url github.io);
+HORIZONTE para 2027, 2028 e 2030 com previsoes (quem e quando, o quê, url), arckhe e voce; HOJE = "dez2026";
 as funções era(eid) e indice(eid). Não invente data: deixe TODO onde eu preciso conferir a fonte.
 ```
 

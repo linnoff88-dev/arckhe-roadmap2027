@@ -11,7 +11,7 @@ def linha():
         for data, oque, _ in e["marcos"]:
             out.append(f"{'':>9}  · {data}: {oque}")
         out.append("")
-    out.append("A ligação ano → nível AL é leitura do INEMA (escada AL1–AL5 da Escada 2028). AL6 = hipótese.")
+    out.append("A ligação ano → nível AL é leitura do ARCKHÉ AI (escada AL1–AL5 da Escada 2028). AL6 = hipótese.")
     return "\n".join(out)
 
 
@@ -24,8 +24,8 @@ def horizonte():
         if h.get("leitura"):
             out.append(f"  {h['leitura']}")
         out.append(f"  você: {h['voce']}")
-        for nome, url in h["inema"]:
-            out.append(f"  INEMA · {nome}: {url}")
+        for nome, url in h["arckhe"]:
+            out.append(f"  ARCKHÉ AI · {nome}: {url}")
         out.append("")
     out.append("Previsão não é fato. Confira a data de cada uma no Placar 2027.")
     return "\n".join(out)
@@ -74,13 +74,13 @@ def relatorio(res):
     s = res["seguinte"]
     if s:
         out.append(f"Próximo passo ({s['ano']}, \"{s['comando']}\"): {s['proximo']}")
-        for nome, url in s["inema"]:
+        for nome, url in s["arckhe"]:
             out.append(f"  Comece por: {nome} — {url}")
     out.append(f"Diagnóstico tarefa por tarefa: Escada 2028 — {ESCADA_LINK}")
     return "\n".join(out)
 
 
-PEDIDO = """Leia o Roadmap 2027 do INEMA: {guia}
+PEDIDO = """Leia o Roadmap 2027 do ARCKHÉ AI: {guia}
 São 7 fases da IA, de 2022 a 2027: Responda (2022), Produza (2023), Aprenda sobre o meu negócio (2024),
 Construa (2025), Trabalhe (2026), Opere (dez/2026) e Resolva e melhore sozinho (2027, hipótese).
 
@@ -103,7 +103,7 @@ def markdown():
     """Gera o LINHA.md (fonte única → texto com links)."""
     out = ["# Linha do tempo da IA: da conversa à ação (2022 → 2030)", "",
            "Gerado por `python3 -m kit markdown` a partir de `kit/dados.py`. O ano de cada fase é o ano do hype.",
-           "A ligação ano → nível AL é leitura do INEMA; 2027 e AL6 são hipótese.", "",
+           "A ligação ano → nível AL é leitura do ARCKHÉ AI; 2027 e AL6 são hipótese.", "",
            "## O que fizemos", "",
            "| Ano | Comando | Hype | O que desejávamos | Nível |", "|---|---|---|---|---|"]
     for e in ERAS:
@@ -120,11 +120,11 @@ def markdown():
         if h.get("leitura"):
             out.append(f"- {h['leitura']}")
         out.append(f"- **Você:** {h['voce']}")
-        for nome, url in h["inema"]:
-            out.append(f"- INEMA: [{nome}]({url})")
+        for nome, url in h["arckhe"]:
+            out.append(f"- ARCKHÉ AI: [{nome}]({url})")
         out.append("")
-    out += ["## O que o INEMA já tem para cada fase", ""]
+    out += ["## O que o ARCKHÉ AI já tem para cada fase", ""]
     for e in ERAS:
-        for nome, url in e["inema"]:
+        for nome, url in e["arckhe"]:
             out.append(f"- {e['ano']}: [{nome}]({url})")
     return "\n".join(out) + "\n"

@@ -1,7 +1,7 @@
 # Linha do tempo da IA: da conversa à ação (2022 → 2030)
 
 Gerado por `python3 -m kit markdown` a partir de `kit/dados.py`. O ano de cada fase é o ano do hype.
-A ligação ano → nível AL é leitura do INEMA; 2027 e AL6 são hipótese.
+A ligação ano → nível AL é leitura do ARCKHÉ AI; 2027 e AL6 são hipótese.
 
 ## O que fizemos
 
@@ -28,39 +28,39 @@ A ligação ano → nível AL é leitura do INEMA; 2027 e AL6 são hipótese.
 - **16/05/2025** — OpenAI lança o Codex na nuvem ([fonte](https://openai.com/index/introducing-codex/))
 - **jan–fev/2026** — OpenClaw, agente aberto que roda na sua máquina, vira febre no GitHub ([fonte](https://www.techtarget.com/it-strategy/feature/OpenClaw-and-Moltbook-explained-The-latest-AI-agent-craze))
 - **14/12/2026** — OpenAI lança o Skydive: a IA vê a tela, clica e digita por você ([fonte](https://deploymentsafety.openai.com/gpt-6-1-terra/skydive))
-- **dez/2026** — Surgem operadores abertos e grátis, como o Hover (MIT) ([fonte](https://inematds.github.io/hover/guia/))
+- **dez/2026** — Surgem operadores abertos e grátis, como o Hover (MIT) ([fonte](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/))
 
 ## Para onde vamos (previsões)
 
 ### 2027: A IA começa a pesquisar a própria IA
-- Previsão de AI Futures Project (autores do AI 2027), 10/11/2026: todos os autores passaram a ver como provável, em 2027, um pesquisador de IA sobre-humano ([ver](https://inematds.github.io/relogio-2027/guia/))
+- Previsão de AI Futures Project (autores do AI 2027), 10/11/2026: todos os autores passaram a ver como provável, em 2027, um pesquisador de IA sobre-humano ([ver](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/))
 - **Você:** Entregar objetivos com critério de pronto e manter as travas que a IA não pode mudar.
-- INEMA: [Placar 2027: 10 previsões com data de conferir](https://inematds.github.io/placar-ia-2027/guia/)
-- INEMA: [Relógio 2027: refaça as contas e meça a sua semana](https://inematds.github.io/relogio-2027/guia/)
-- INEMA: [Controle AL6: a IA melhora, quem decide é você](https://inematds.github.io/controle-al6/guia/)
+- ARCKHÉ AI: [Placar 2027: 10 previsões com data de conferir](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
+- ARCKHÉ AI: [Relógio 2027: refaça as contas e meça a sua semana](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
+- ARCKHÉ AI: [Controle AL6: a IA melhora, quem decide é você](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
 
 ### 2028: O trabalho de escritório na mira
-- Previsão de AI Futures Project, 10/11/2026: de 35% a 65% de chance de uma IA que automatiza todo o trabalho de escritório antes de 2028 ([ver](https://inematds.github.io/relogio-2027/guia/))
+- Previsão de AI Futures Project, 10/11/2026: de 35% a 65% de chance de uma IA que automatiza todo o trabalho de escritório antes de 2028 ([ver](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/))
 - **Você:** Estar do lado de quem comanda a IA: cada tarefa sua um degrau acima.
-- INEMA: [Escada 2028: descubra o seu degrau AL1–AL5](https://inematds.github.io/futuro2028/guia/)
-- INEMA: [Alerta IA 2028: a IA que melhora a si mesma](https://inematds.github.io/ia2028alerta/)
+- ARCKHÉ AI: [Escada 2028: descubra o seu degrau AL1–AL5](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
+- ARCKHÉ AI: [Alerta IA 2028: a IA que melhora a si mesma](https://linnoff88-dev.github.io/arckhe-roadmap2027/ia2028alerta/)
 
 ### 2030: As profissões de quem comanda a IA
-- Previsão de Bill Gates, entrevista ao Decoder (The Verge): uma transição de uns 20 anos, com IA e robôs, com ganhadores e perdedores ([ver](https://inematds.github.io/revolucao-2-20/guia/))
-- Leitura do INEMA: 2030 fica no começo dessa transição, não no fim.
+- Previsão de Bill Gates, entrevista ao Decoder (The Verge): uma transição de uns 20 anos, com IA e robôs, com ganhadores e perdedores ([ver](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/))
+- Leitura do ARCKHÉ AI: 2030 fica no começo dessa transição, não no fim.
 - **Você:** Ter um papel que a IA não ocupa sozinha: decidir, conferir, ensinar e responder pelo resultado.
-- INEMA: [Profissional 2030: consultor, auditor, mentor e treinador de IA](https://inematds.github.io/profissional-2030/)
-- INEMA: [PHA 2030: preparar pessoas e empresas para adotar IA](https://inematds.github.io/pha2030-aula/)
-- INEMA: [Revolução 2·20: os prazos de Gates](https://inematds.github.io/revolucao-2-20/guia/)
+- ARCKHÉ AI: [Profissional 2030: consultor, auditor, mentor e treinador de IA](https://linnoff88-dev.github.io/arckhe-roadmap2027/profissional-2030/)
+- ARCKHÉ AI: [PHA 2030: preparar pessoas e empresas para adotar IA](https://linnoff88-dev.github.io/arckhe-roadmap2027/pha2030-aula/)
+- ARCKHÉ AI: [Revolução 2·20: os prazos de Gates](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
 
-## O que o INEMA já tem para cada fase
+## O que o ARCKHÉ AI já tem para cada fase
 
-- 2023: [Prompts 10x](https://inematds.github.io/prompts10x/guia/)
-- 2024: [Nod, o agente pessoal da n8n](https://inematds.github.io/nod-n8n/guia/)
-- 2025: [Vibe Coding na Prática (curso)](https://inematds.github.io/vibe-coding/)
-- 2026: [/os-agentes: monte o seu sistema de agentes](https://inematds.github.io/os-agentes/guia/)
-- 2026: [Painel do seu Jarvis](https://inematds.github.io/jarvis-painel/guia/)
-- dez/2026: [Skydive ou Skynet? (bancada de teste)](https://inematds.github.io/skydive-ou-skynet/guia/)
-- dez/2026: [Hover, o operador aberto](https://inematds.github.io/hover/guia/)
-- 2027?: [Controle AL6: quem decide é você](https://inematds.github.io/controle-al6/guia/)
-- 2027?: [Placar 2027: as previsões com data de conferir](https://inematds.github.io/placar-ia-2027/guia/)
+- 2023: [Prompts 10x](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
+- 2024: [Nod, o agente pessoal da n8n](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
+- 2025: [Vibe Coding na Prática (curso)](https://linnoff88-dev.github.io/arckhe-roadmap2027/vibe-coding/)
+- 2026: [/os-agentes: monte o seu sistema de agentes](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
+- 2026: [Painel do seu Jarvis](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
+- dez/2026: [Skydive ou Skynet? (bancada de teste)](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
+- dez/2026: [Hover, o operador aberto](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
+- 2027?: [Controle AL6: quem decide é você](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)
+- 2027?: [Placar 2027: as previsões com data de conferir](https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/)

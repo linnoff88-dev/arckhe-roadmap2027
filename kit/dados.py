@@ -3,7 +3,7 @@
 Regras de conteúdo:
 - Toda data de lançamento tem fonte primária ou cobertura conferida (campo `fonte`).
 - O "ano" de cada fase é o ano do HYPE (quando virou assunto de todo mundo), não só a data do lançamento.
-- Os níveis AL são da Escada 2028 (https://github.com/inematds/futuro2028). A ligação ano → nível é leitura do INEMA.
+- Os níveis AL são da Escada 2028 (https://github.com/linnoff88-dev/futuro2028). A ligação ano → nível é leitura do ARCKHÉ AI.
 - 2027 e AL6 são HIPÓTESE, não previsão com data.
 """
 
@@ -30,7 +30,7 @@ ERAS = [
         ],
         "pergunta": "Você conversa com uma IA (ChatGPT, Claude ou Gemini) pelo menos uma vez por semana?",
         "proximo": "Abra uma IA de conversa e peça uma coisa real do seu trabalho desta semana, não uma curiosidade.",
-        "inema": [],
+        "arckhe": [],
     },
     {
         "id": "2023",
@@ -46,7 +46,7 @@ ERAS = [
         ],
         "pergunta": "Você usa pedidos bem montados (com contexto, exemplo e formato) para produzir texto, imagem ou planilha do trabalho?",
         "proximo": "Monte um pedido com contexto, exemplo e formato de saída, e guarde os que funcionam numa pasta de pedidos.",
-        "inema": [("Prompts 10x", "https://inematds.github.io/prompts10x/guia/")],
+        "arckhe": [("Prompts 10x", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/")],
     },
     {
         "id": "2024",
@@ -63,7 +63,7 @@ ERAS = [
         ],
         "pergunta": "Você tem um assistente que já conhece os documentos do seu trabalho (um GPT, um Projeto do Claude, um NotebookLM)?",
         "proximo": "Crie um assistente com 3 a 5 documentos do seu trabalho e faça a ele as perguntas que os clientes fazem a você.",
-        "inema": [("Nod, o agente pessoal da n8n", "https://inematds.github.io/nod-n8n/guia/")],
+        "arckhe": [("Nod, o agente pessoal da n8n", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/")],
     },
     {
         "id": "2025",
@@ -80,7 +80,7 @@ ERAS = [
         ],
         "pergunta": "Você já criou um site, sistema ou automação descrevendo o que queria em português, sem escrever o código?",
         "proximo": "Peça a um agente de código (Claude Code ou Codex) uma ferramenta pequena que você usaria amanhã, e confira o que ele fez.",
-        "inema": [("Vibe Coding na Prática (curso)", "https://inematds.github.io/vibe-coding/")],
+        "arckhe": [("Vibe Coding na Prática (curso)", "https://linnoff88-dev.github.io/arckhe-roadmap2027/vibe-coding/")],
     },
     {
         "id": "2026",
@@ -96,8 +96,8 @@ ERAS = [
         ],
         "pergunta": "Você tem um agente que trabalha sozinho (agendado ou num servidor) e chama você só quando precisa?",
         "proximo": "Escolha uma rotina semanal que dá para conferir (relatório, resumo, cobrança de pendência) e deixe um agente fazer, com você conferindo.",
-        "inema": [("/os-agentes: monte o seu sistema de agentes", "https://inematds.github.io/os-agentes/guia/"),
-                  ("Painel do seu Jarvis", "https://inematds.github.io/jarvis-painel/guia/")],
+        "arckhe": [("/os-agentes: monte o seu sistema de agentes", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"),
+                  ("Painel do seu Jarvis", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/")],
     },
     {
         "id": "dez2026",
@@ -110,12 +110,12 @@ ERAS = [
         "marcos": [
             ("14/12/2026", "OpenAI lança o Skydive: a IA vê a tela, clica e digita por você",
              "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"),
-            ("dez/2026", "Surgem operadores abertos e grátis, como o Hover (MIT)", "https://inematds.github.io/hover/guia/"),
+            ("dez/2026", "Surgem operadores abertos e grátis, como o Hover (MIT)", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"),
         ],
         "pergunta": "Você já testou, num ambiente separado, uma IA que mexe nas telas do computador por você?",
         "proximo": "Antes de soltar um operador nos seus arquivos, teste-o numa bancada de mentira e veja o que ele faria.",
-        "inema": [("Skydive ou Skynet? (bancada de teste)", "https://inematds.github.io/skydive-ou-skynet/guia/"),
-                  ("Hover, o operador aberto", "https://inematds.github.io/hover/guia/")],
+        "arckhe": [("Skydive ou Skynet? (bancada de teste)", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"),
+                  ("Hover, o operador aberto", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/")],
     },
     {
         "id": "2027",
@@ -129,12 +129,12 @@ ERAS = [
         "marcos": [],
         "pergunta": "Você já entrega um OBJETIVO inteiro (não uma tarefa) e a IA volta com o resultado e com o que mudaria no próprio processo?",
         "proximo": "Escreva um objetivo com o critério de pronto e as regras que a IA não pode mudar, e guarde a última palavra com você.",
-        "inema": [("Controle AL6: quem decide é você", "https://inematds.github.io/controle-al6/guia/"),
-                  ("Placar 2027: as previsões com data de conferir", "https://inematds.github.io/placar-ia-2027/guia/")],
+        "arckhe": [("Controle AL6: quem decide é você", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"),
+                  ("Placar 2027: as previsões com data de conferir", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/")],
     },
 ]
 
-# Para onde vamos: PREVISÕES (de quem, quando) e o que o INEMA já tem para cada horizonte.
+# Para onde vamos: PREVISÕES (de quem, quando) e o que o ARCKHÉ AI já tem para cada horizonte.
 # Nada aqui é fato: cada linha diz quem previu e a data da previsão.
 HORIZONTE = [
     {
@@ -143,11 +143,11 @@ HORIZONTE = [
         "previsoes": [
             ("AI Futures Project (autores do AI 2027), 10/11/2026",
              "todos os autores passaram a ver como provável, em 2027, um pesquisador de IA sobre-humano",
-             "https://inematds.github.io/relogio-2027/guia/"),
+             "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"),
         ],
-        "inema": [("Placar 2027: 10 previsões com data de conferir", "https://inematds.github.io/placar-ia-2027/guia/"),
-                  ("Relógio 2027: refaça as contas e meça a sua semana", "https://inematds.github.io/relogio-2027/guia/"),
-                  ("Controle AL6: a IA melhora, quem decide é você", "https://inematds.github.io/controle-al6/guia/")],
+        "arckhe": [("Placar 2027: 10 previsões com data de conferir", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"),
+                  ("Relógio 2027: refaça as contas e meça a sua semana", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"),
+                  ("Controle AL6: a IA melhora, quem decide é você", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/")],
         "voce": "Entregar objetivos com critério de pronto e manter as travas que a IA não pode mudar.",
     },
     {
@@ -156,10 +156,10 @@ HORIZONTE = [
         "previsoes": [
             ("AI Futures Project, 10/11/2026",
              "de 35% a 65% de chance de uma IA que automatiza todo o trabalho de escritório antes de 2028",
-             "https://inematds.github.io/relogio-2027/guia/"),
+             "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"),
         ],
-        "inema": [("Escada 2028: descubra o seu degrau AL1–AL5", "https://inematds.github.io/futuro2028/guia/"),
-                  ("Alerta IA 2028: a IA que melhora a si mesma", "https://inematds.github.io/ia2028alerta/")],
+        "arckhe": [("Escada 2028: descubra o seu degrau AL1–AL5", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"),
+                  ("Alerta IA 2028: a IA que melhora a si mesma", "https://linnoff88-dev.github.io/arckhe-roadmap2027/ia2028alerta/")],
         "voce": "Estar do lado de quem comanda a IA: cada tarefa sua um degrau acima.",
     },
     {
@@ -168,19 +168,19 @@ HORIZONTE = [
         "previsoes": [
             ("Bill Gates, entrevista ao Decoder (The Verge)",
              "uma transição de uns 20 anos, com IA e robôs, com ganhadores e perdedores",
-             "https://inematds.github.io/revolucao-2-20/guia/"),
+             "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"),
         ],
-        "inema": [("Profissional 2030: consultor, auditor, mentor e treinador de IA", "https://inematds.github.io/profissional-2030/"),
-                  ("PHA 2030: preparar pessoas e empresas para adotar IA", "https://inematds.github.io/pha2030-aula/"),
-                  ("Revolução 2·20: os prazos de Gates", "https://inematds.github.io/revolucao-2-20/guia/")],
-        "leitura": "Leitura do INEMA: 2030 fica no começo dessa transição, não no fim.",
+        "arckhe": [("Profissional 2030: consultor, auditor, mentor e treinador de IA", "https://linnoff88-dev.github.io/arckhe-roadmap2027/profissional-2030/"),
+                  ("PHA 2030: preparar pessoas e empresas para adotar IA", "https://linnoff88-dev.github.io/arckhe-roadmap2027/pha2030-aula/"),
+                  ("Revolução 2·20: os prazos de Gates", "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/")],
+        "leitura": "Leitura do ARCKHÉ AI: 2030 fica no começo dessa transição, não no fim.",
         "voce": "Ter um papel que a IA não ocupa sozinha: decidir, conferir, ensinar e responder pelo resultado.",
     },
 ]
 
-ESCADA_LINK ="https://inematds.github.io/futuro2028/guia/"
-REPO = "https://github.com/inematds/roadmap2027"
-GUIA = "https://inematds.github.io/roadmap2027/guia/"
+ESCADA_LINK ="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"
+REPO = "https://github.com/linnoff88-dev/arckhe-roadmap2027"
+GUIA = "https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/"
 HOJE = "dez2026"  # onde o mundo está (20/12/2026)
 
 

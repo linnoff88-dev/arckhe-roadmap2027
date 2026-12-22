@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roadmap 2027 — ¿en qué año de la IA te quedaste?</title>
 <meta name="description" content="¿Todavía solo conversas con la IA? Ya puede trabajar y manejar la computadora por ti. Con 7 preguntas, descubre en qué año de la IA te quedaste y cuál es tu próximo paso.">
 <meta property="og:title" content="Roadmap 2027: ¿todavía solo conversas con la IA?">
-<meta property="og:description" content="7 preguntas de sí o no: tu año de la IA, tu próximo paso y hacia dónde vamos en 2027, 2028 y 2030. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/roadmap2027/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/roadmap2027/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/roadmap2027/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/roadmap2027/guia/es/">
+<meta property="og:description" content="7 preguntas de sí o no: tu año de la IA, tu próximo paso y hacia dónde vamos en 2027, 2028 y 2030. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -359,11 +360,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="#top">🧭 Roadmap 2027</a>
+    <a class="logo" href="#top">Roadmap 2027</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-roadmap2027" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">La línea de tiempo</a><a href="#meuano">Tu año</a><a href="#horizonte">2027–2030</a><a href="#comecar">En la práctica</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -401,7 +400,7 @@
 <p class="frase"><strong>Quieres ir más allá de conversar con la IA y saber qué paso dar para que trabaje por ti.</strong> Este kit gratuito incluye tres cosas:</p>
 <ul class="tres-j">
 <li>lo que hicimos: de 2022 a diciembre de 2026, qué instrucciones se le daban a la IA en cada etapa y cuándo ocurrieron los avances más importantes;</li>
-<li>las 7 preguntas: tu "año de la IA", el siguiente paso y el proyecto de INEMA para esa etapa;</li>
+<li>las 7 preguntas: tu "año de la IA", el siguiente paso y el proyecto de ARCKHÉ AI para esa etapa;</li>
 <li>hacia dónde vamos: 2027, 2028 y 2030, con las predicciones, quién las hizo y cuándo.</li>
 </ul>
 <p class="mut">Responde aquí en la página o pega la instrucción en la IA que ya usas. Si usas la terminal, encontrarás la misma prueba en el kit de GitHub.</p>
@@ -457,7 +456,7 @@
 </article>
 <article class="passo">
 <header><span class="n">4</span><h3>Das el siguiente paso</h3></header>
-<div class="quem"><span class="tag">Tú</span><p>Da un paso concreto con el proyecto gratuito de INEMA para esa fase. En 3 meses, vuelve a responder.</p></div>
+<div class="quem"><span class="tag">Tú</span><p>Da un paso concreto con el proyecto gratuito de ARCKHÉ AI para esa fase. En 3 meses, vuelve a responder.</p></div>
 <p class="porque"><span>Por qué</span> Avanzar una fase a la vez te ayuda a mantener el ritmo en el día a día.</p>
 </article>
 </div>
@@ -468,7 +467,7 @@
 <section id="jeitos"><div class="wrap">
 <p class="kicker">Lo que hicimos</p>
 <h2>De la conversación a la acción: la instrucción de cada época</h2>
-<p class="sub">Cada franja muestra una etapa: qué queríamos, qué hitos la marcaron y cuándo, y qué proyecto hizo INEMA. Los niveles (AL2 a AL5) vienen de Escalera 2028. INEMA asignó un nivel a cada año según su propia interpretación.</p>
+<p class="sub">Cada franja muestra una etapa: qué queríamos, qué hitos la marcaron y cuándo, y qué proyecto hizo ARCKHÉ AI. Los niveles (AL2 a AL5) vienen de Escalera 2028. ARCKHÉ AI asignó un nivel a cada año según su propia interpretación.</p>
 <figure class="curva"><img alt="Gráfico De la conversación a la acción: la curva sube despacio de 2022 a 2025, se dispara en 2026 y sigue con una línea punteada para mostrar la hipótesis de 2027" height="1080" loading="lazy" src="../assets/curva-2022-2027.jpg" width="1920"/><figcaption>La curva sube. La ilustración está fuera de escala y conserva las etiquetas de la primera versión, como "Personaliza" y "Mira y escucha". Las franjas de abajo muestran las etapas oficiales, con sus fechas y fuentes. (en portugués)</figcaption></figure>
 <div class="jeitos-l">
 <article class="jeito-l">
@@ -491,7 +490,7 @@
 <p>Lo que causó sensación fue la IA generativa y aprender a darle buenas instrucciones. Con una instrucción clara, la IA podía crear textos, imágenes y hojas de cálculo. Quien aprendió a incluir el contexto, un ejemplo y el formato podía producir contenido en minutos.</p>
 <ul class="marcos"><li><b>14 de marzo de 2023</b> OpenAI lanza GPT-4 (<a href="https://openai.com/index/gpt-4-research/" target="_blank" rel="noopener">fuente</a>)</li><li><b>6 de noviembre de 2023</b> OpenAI anuncia los GPT personalizados (<a href="https://openai.com/index/introducing-gpts/" target="_blank" rel="noopener">fuente</a>)</li></ul>
 <p class="analogia">Como en el día a día: un redactor rápido. Si le das instrucciones claras, te entrega un borrador.</p>
-<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/prompts10x/guia/" target="_blank" rel="noopener">Prompts 10x</a></li></ul>
+<ul class="chips"><li>En ARCKHÉ AI: <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Prompts 10x</a></li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -503,7 +502,7 @@
 <p>Causaron sensación los GPT personalizados, el RAG (la IA consulta tus documentos antes de responder) y las automatizaciones. La IA empezó a ver y oír en tiempo real. También surgió MCP, el estándar para conectar la IA con otras herramientas.</p>
 <ul class="marcos"><li><b>10 de enero de 2024</b> Abre la tienda de GPT, llamada GPT Store (<a href="https://openai.com/index/introducing-the-gpt-store/" target="_blank" rel="noopener">fuente</a>)</li><li><b>13 de mayo de 2024</b> GPT-4o: la IA ve y oye en tiempo real (<a href="https://openai.com/index/hello-gpt-4o/" target="_blank" rel="noopener">fuente</a>)</li><li><b>25 de noviembre de 2024</b> Anthropic lanza MCP (<a href="https://www.anthropic.com/news/model-context-protocol" target="_blank" rel="noopener">fuente</a>)</li></ul>
 <p class="analogia">Como en el día a día: el empleado nuevo que leyó el manual de la empresa antes de su primer día.</p>
-<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/nod-n8n/guia/" target="_blank" rel="noopener">Nod, el agente personal de n8n</a></li></ul>
+<ul class="chips"><li>En ARCKHÉ AI: <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Nod, el agente personal de n8n</a></li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -515,7 +514,7 @@
 <p>Causaron sensación el vibe coding (describes en tus propias palabras el sistema que quieres y la IA escribe el código), MCP y los agentes de programación. AL3 significa que la IA hace el trabajo y tú lo apruebas.</p>
 <ul class="marcos"><li><b>2 de febrero de 2025</b> Andrej Karpathy le da nombre al vibe coding (<a href="https://en.wikipedia.org/wiki/Vibe_coding" target="_blank" rel="noopener">fuente</a>)</li><li><b>24 de febrero de 2025</b> Anthropic presenta Claude Code (<a href="https://www.anthropic.com/news/claude-3-7-sonnet" target="_blank" rel="noopener">fuente</a>)</li><li><b>16 de mayo de 2025</b> OpenAI lanza Codex en la nube (<a href="https://openai.com/index/introducing-codex/" target="_blank" rel="noopener">fuente</a>)</li></ul>
 <p class="analogia">Como en el día a día: un contratista. Le describes la casa, él la construye y al final revisas la obra.</p>
-<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/vibe-coding/" target="_blank" rel="noopener">Vibe Coding en la práctica (curso)</a></li></ul>
+<ul class="chips"><li>En ARCKHÉ AI: <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/vibe-coding/" target="_blank" rel="noopener">Vibe Coding en la práctica (curso)</a></li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -527,7 +526,7 @@
 <p>Causaron sensación OpenClaw, los "Jarvis" y el sistema operativo para agentes. Estos agentes trabajan solos, a horas programadas o en un servidor (una computadora que siempre está encendida). Solo te avisan cuando te necesitan. AL4 significa que solo revisas el resultado.</p>
 <ul class="marcos"><li><b>enero a febrero de 2026</b> OpenClaw, un agente de código abierto que funciona en tu computadora, causa sensación en GitHub (<a href="https://www.techtarget.com/it-strategy/feature/OpenClaw-and-Moltbook-explained-The-latest-AI-agent-craze" target="_blank" rel="noopener">fuente</a>)</li></ul>
 <p class="analogia">Como en el día a día: el asistente que tiene la llave de la oficina. Trabaja cuando no estás y te llama si necesitas tomar una decisión.</p>
-<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/os-agentes/guia/" target="_blank" rel="noopener">/os-agentes</a></li><li><a href="https://inematds.github.io/jarvis-painel/guia/" target="_blank" rel="noopener">Panel de tu Jarvis</a></li></ul>
+<ul class="chips"><li>En ARCKHÉ AI: <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">/os-agentes</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Panel de tu Jarvis</a></li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -537,9 +536,9 @@
 <h3>"Opera por mí."</h3>
 <p class="bom">Lo que queríamos: dejar que la IA maneje la computadora.</p>
 <p>Ahora llaman la atención Skydive, Hover y los operadores de PC. La IA ve la pantalla, hace clic y escribe por ti en los programas que ya usas.</p>
-<ul class="marcos"><li><b>14 de diciembre de 2026</b> OpenAI lanza Skydive: la IA ve la pantalla, hace clic y escribe por ti (<a href="https://deploymentsafety.openai.com/gpt-6-1-terra/skydive" target="_blank" rel="noopener">fuente</a>)</li><li><b>diciembre de 2026</b> Surgen operadores de código abierto y gratuitos, como Hover, con licencia MIT (<a href="https://inematds.github.io/hover/guia/" target="_blank" rel="noopener">ver</a>)</li></ul>
+<ul class="marcos"><li><b>14 de diciembre de 2026</b> OpenAI lanza Skydive: la IA ve la pantalla, hace clic y escribe por ti (<a href="https://deploymentsafety.openai.com/gpt-6-1-terra/skydive" target="_blank" rel="noopener">fuente</a>)</li><li><b>diciembre de 2026</b> Surgen operadores de código abierto y gratuitos, como Hover, con licencia MIT (<a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">ver</a>)</li></ul>
 <p class="analogia">Como en el día a día: le prestas tu computadora a alguien para que haga algo por ti. Esa persona ve la pantalla, hace clic y escribe.</p>
-<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/skydive-ou-skynet/guia/" target="_blank" rel="noopener">¿Skydive o Skynet? (banco de pruebas)</a></li><li><a href="https://inematds.github.io/hover/guia/" target="_blank" rel="noopener">Hover, el operador de código abierto</a></li></ul>
+<ul class="chips"><li>En ARCKHÉ AI: <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">¿Skydive o Skynet? (banco de pruebas)</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Hover, el operador de código abierto</a></li></ul>
 </div>
 </article>
 <article class="jeito-l hip">
@@ -548,15 +547,15 @@
 <p class="num">2027? · nivel AL5 · hipótesis</p>
 <h3>"Resuelve y mejora por tu cuenta."</h3>
 <p class="bom">Lo que querremos: delegar objetivos completos.</p>
-<p>La hipótesis de INEMA para 2027 es que habrá sistemas capaces de trabajar y mejorar por su cuenta. Le das a la IA un objetivo completo y te devuelve el resultado junto con ideas para mejorar su forma de trabajar. AL5 significa que la IA se encarga y te avisa. Por ahora, sigue siendo una hipótesis.</p>
+<p>La hipótesis de ARCKHÉ AI para 2027 es que habrá sistemas capaces de trabajar y mejorar por su cuenta. Le das a la IA un objetivo completo y te devuelve el resultado junto con ideas para mejorar su forma de trabajar. AL5 significa que la IA se encarga y te avisa. Por ahora, sigue siendo una hipótesis.</p>
 <p class="analogia">Como en el día a día: le das una meta al gerente y él vuelve con el resultado y con ideas para trabajar mejor.</p>
-<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Control AL6: tú decides</a></li><li><a href="https://inematds.github.io/placar-ia-2027/guia/" target="_blank" rel="noopener">Marcador 2027</a></li></ul>
+<ul class="chips"><li>En ARCKHÉ AI: <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Control AL6: tú decides</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Marcador 2027</a></li></ul>
 </div>
 </article>
 </div>
 <div class="tabela-wrap">
 <table class="tabela">
-<thead><tr><th>Año</th><th>La instrucción</th><th>Lo que queríamos</th><th>Nivel (según INEMA)</th></tr></thead>
+<thead><tr><th>Año</th><th>La instrucción</th><th>Lo que queríamos</th><th>Nivel (según ARCKHÉ AI)</th></tr></thead>
 <tbody>
 <tr><th>2022</th><td>Responde por mí.</td><td>Conversar con la IA</td><td>AL2: la IA te ayuda y tú haces el trabajo</td></tr>
 <tr><th>2023</th><td>Produce para mí.</td><td>Producir contenido</td><td>AL2: la IA te ayuda y tú haces el trabajo</td></tr>
@@ -588,15 +587,15 @@
 <div class="resp" aria-live="polite">
 <p class="espera" data-k="x">Responde las 7 preguntas para ver tu año.</p>
 <div class="res" data-k="-1" hidden><p class="ano">Tu etapa es anterior a 2022 · nivel AL1</p><p>Ya estamos en diciembre de 2026. Te faltan 6 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2022, "Responde por mí."):</b> abre un chat con una IA y pídele ayuda con algo concreto que tengas que hacer esta semana en el trabajo.</p></div>
-<div class="res" data-k="0" hidden><p class="ano">Tu etapa es 2022 ("Responde por mí.") · nivel AL2</p><p>Ya estamos en diciembre de 2026. Te faltan 5 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2023, "Produce para mí."):</b> escribe una instrucción con contexto, un ejemplo y el formato que quieres recibir. Guarda en una carpeta las instrucciones que funcionen.</p><p>Empieza con <a href="https://inematds.github.io/prompts10x/guia/" target="_blank" rel="noopener">Prompts 10x</a></p></div>
-<div class="res" data-k="1" hidden><p class="ano">Tu etapa es 2023 ("Produce para mí.") · nivel AL2</p><p>Ya estamos en diciembre de 2026. Te faltan 4 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2024, "Aprende sobre mi negocio."):</b> crea un asistente con 3 a 5 documentos de tu trabajo y hazle las preguntas que te hacen tus clientes.</p><p>Empieza con <a href="https://inematds.github.io/nod-n8n/guia/" target="_blank" rel="noopener">Nod, el agente personal de n8n</a></p></div>
-<div class="res" data-k="2" hidden><p class="ano">Tu etapa es 2024 ("Aprende sobre mi negocio.") · nivel AL2</p><p>Ya estamos en diciembre de 2026. Te faltan 3 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2025, "Construye para mí."):</b> pídele a un agente de programación (Claude Code o Codex) que cree una herramienta sencilla que usarías mañana. Revisa lo que hizo.</p><p>Empieza con <a href="https://inematds.github.io/vibe-coding/" target="_blank" rel="noopener">Vibe Coding en la práctica (curso)</a></p></div>
-<div class="res" data-k="3" hidden><p class="ano">Tu etapa es 2025 ("Construye para mí.") · nivel AL3</p><p>Ya estamos en diciembre de 2026. Te faltan 2 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2026, "Trabaja para mí."):</b> elige una tarea semanal fácil de revisar, como preparar un informe, hacer un resumen o mandar recordatorios sobre pendientes. Deja que un agente la haga y revisa el resultado.</p><p>Empieza con <a href="https://inematds.github.io/os-agentes/guia/" target="_blank" rel="noopener">/os-agentes</a> · <a href="https://inematds.github.io/jarvis-painel/guia/" target="_blank" rel="noopener">Panel de tu Jarvis</a></p></div>
-<div class="res" data-k="4" hidden><p class="ano">Tu etapa es 2026 ("Trabaja para mí.") · nivel AL4</p><p>Ya estamos en diciembre de 2026. Te falta 1 etapa para llegar hasta ahí.</p><p><b>Siguiente paso (diciembre de 2026, "Opera por mí."):</b> antes de darle al operador acceso a tus archivos, pruébalo en un entorno simulado y fíjate qué haría.</p><p>Empieza con <a href="https://inematds.github.io/skydive-ou-skynet/guia/" target="_blank" rel="noopener">¿Skydive o Skynet?</a> · <a href="https://inematds.github.io/hover/guia/" target="_blank" rel="noopener">Hover, el operador de código abierto</a></p></div>
-<div class="res" data-k="5" hidden><p class="ano">Tu etapa es diciembre de 2026 ("Opera por mí.") · nivel AL4</p><p>Estás al día con diciembre de 2026.</p><p><b>Siguiente paso (2027?, "Resuelve y mejora por tu cuenta."):</b> escribe un objetivo, define cómo sabrás que se cumplió y qué reglas debe respetar la IA. Quédate con la última palabra.</p><p>Empieza con <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Control AL6</a> · <a href="https://inematds.github.io/placar-ia-2027/guia/" target="_blank" rel="noopener">Marcador 2027</a></p></div>
-<div class="res" data-k="6" hidden><p class="ano">Tu etapa es 2027? ("Resuelve y mejora por tu cuenta.") · nivel AL5</p><p>Ya vas por delante del resto del mundo. Le asignas objetivos completos a la IA. Mantén los límites claros.</p><p>Empieza con <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Control AL6</a></p></div>
+<div class="res" data-k="0" hidden><p class="ano">Tu etapa es 2022 ("Responde por mí.") · nivel AL2</p><p>Ya estamos en diciembre de 2026. Te faltan 5 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2023, "Produce para mí."):</b> escribe una instrucción con contexto, un ejemplo y el formato que quieres recibir. Guarda en una carpeta las instrucciones que funcionen.</p><p>Empieza con <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Prompts 10x</a></p></div>
+<div class="res" data-k="1" hidden><p class="ano">Tu etapa es 2023 ("Produce para mí.") · nivel AL2</p><p>Ya estamos en diciembre de 2026. Te faltan 4 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2024, "Aprende sobre mi negocio."):</b> crea un asistente con 3 a 5 documentos de tu trabajo y hazle las preguntas que te hacen tus clientes.</p><p>Empieza con <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Nod, el agente personal de n8n</a></p></div>
+<div class="res" data-k="2" hidden><p class="ano">Tu etapa es 2024 ("Aprende sobre mi negocio.") · nivel AL2</p><p>Ya estamos en diciembre de 2026. Te faltan 3 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2025, "Construye para mí."):</b> pídele a un agente de programación (Claude Code o Codex) que cree una herramienta sencilla que usarías mañana. Revisa lo que hizo.</p><p>Empieza con <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/vibe-coding/" target="_blank" rel="noopener">Vibe Coding en la práctica (curso)</a></p></div>
+<div class="res" data-k="3" hidden><p class="ano">Tu etapa es 2025 ("Construye para mí.") · nivel AL3</p><p>Ya estamos en diciembre de 2026. Te faltan 2 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2026, "Trabaja para mí."):</b> elige una tarea semanal fácil de revisar, como preparar un informe, hacer un resumen o mandar recordatorios sobre pendientes. Deja que un agente la haga y revisa el resultado.</p><p>Empieza con <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">/os-agentes</a> · <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Panel de tu Jarvis</a></p></div>
+<div class="res" data-k="4" hidden><p class="ano">Tu etapa es 2026 ("Trabaja para mí.") · nivel AL4</p><p>Ya estamos en diciembre de 2026. Te falta 1 etapa para llegar hasta ahí.</p><p><b>Siguiente paso (diciembre de 2026, "Opera por mí."):</b> antes de darle al operador acceso a tus archivos, pruébalo en un entorno simulado y fíjate qué haría.</p><p>Empieza con <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">¿Skydive o Skynet?</a> · <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Hover, el operador de código abierto</a></p></div>
+<div class="res" data-k="5" hidden><p class="ano">Tu etapa es diciembre de 2026 ("Opera por mí.") · nivel AL4</p><p>Estás al día con diciembre de 2026.</p><p><b>Siguiente paso (2027?, "Resuelve y mejora por tu cuenta."):</b> escribe un objetivo, define cómo sabrás que se cumplió y qué reglas debe respetar la IA. Quédate con la última palabra.</p><p>Empieza con <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Control AL6</a> · <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Marcador 2027</a></p></div>
+<div class="res" data-k="6" hidden><p class="ano">Tu etapa es 2027? ("Resuelve y mejora por tu cuenta.") · nivel AL5</p><p>Ya vas por delante del resto del mundo. Le asignas objetivos completos a la IA. Mantén los límites claros.</p><p>Empieza con <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Control AL6</a></p></div>
 <p class="pulo" hidden>Ya haces algunas cosas de etapas más avanzadas y tienes una etapa anterior pendiente. Afianza primero la etapa que te faltó.</p>
-<p class="mut esc">Revisa tu nivel en cada tarea con <a href="https://inematds.github.io/futuro2028/guia/" target="_blank" rel="noopener">Escalera 2028</a>. ¿Quieres el plan de 4 semanas? <a href="#comecar">Copia la instrucción</a>.</p>
+<p class="mut esc">Revisa tu nivel en cada tarea con <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Escalera 2028</a>. ¿Quieres el plan de 4 semanas? <a href="#comecar">Copia la instrucción</a>.</p>
 </div>
 <script>
 (function(){
@@ -627,20 +626,20 @@ function mostra(){
 <section id="horizonte"><div class="wrap">
 <p class="kicker">Hacia dónde vamos</p>
 <h2>2027, 2028 y 2030: qué se prevé y qué puedes hacer hoy</h2>
-<p class="sub">Aquí hablamos de predicciones. En cada una verás quién la hizo y cuándo. La idea de que 2027 marca una nueva etapa es una hipótesis de INEMA.</p>
+<p class="sub">Aquí hablamos de predicciones. En cada una verás quién la hizo y cuándo. La idea de que 2027 marca una nueva etapa es una hipótesis de ARCKHÉ AI.</p>
 <div class="horiz">
 <article class="hz"><p class="hz-ano">2027</p><h3>La IA empieza a investigar sobre IA</h3>
-<p class="prev"><span>Predicción</span> AI Futures Project (autores de AI 2027), 10 de noviembre de 2026: todos los autores pasaron a considerar probable que en 2027 haya una IA que supere a los humanos en la investigación sobre IA. <a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">Ver en el Reloj 2027</a></p>
+<p class="prev"><span>Predicción</span> AI Futures Project (autores de AI 2027), 10 de noviembre de 2026: todos los autores pasaron a considerar probable que en 2027 haya una IA que supere a los humanos en la investigación sobre IA. <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Ver en el Reloj 2027</a></p>
 <p><b>Qué puedes hacer:</b> define qué debe lograr la IA y cómo sabrás que terminó. Mantén los límites que la IA no puede cambiar.</p>
-<ul class="lk"><li><a href="https://inematds.github.io/placar-ia-2027/guia/" target="_blank" rel="noopener">Marcador 2027: 10 predicciones con fecha para comprobarlas</a></li><li><a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">Reloj 2027: vuelve a hacer las cuentas y mide tu semana</a></li><li><a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Control AL6: la IA mejora y tú decides</a></li></ul></article>
+<ul class="lk"><li><a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Marcador 2027: 10 predicciones con fecha para comprobarlas</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Reloj 2027: vuelve a hacer las cuentas y mide tu semana</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Control AL6: la IA mejora y tú decides</a></li></ul></article>
 <article class="hz"><p class="hz-ano">2028</p><h3>La IA apunta al trabajo de oficina</h3>
-<p class="prev"><span>Predicción</span> AI Futures Project, 10 de noviembre de 2026: hay entre un 35% y un 65% de probabilidad de que antes de 2028 exista una IA capaz de automatizar todo el trabajo de oficina. <a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">Ver en el Reloj 2027</a></p>
+<p class="prev"><span>Predicción</span> AI Futures Project, 10 de noviembre de 2026: hay entre un 35% y un 65% de probabilidad de que antes de 2028 exista una IA capaz de automatizar todo el trabajo de oficina. <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Ver en el Reloj 2027</a></p>
 <p><b>Qué puedes hacer:</b> aprende a dirigir la IA y lleva cada una de tus tareas al siguiente escalón.</p>
-<ul class="lk"><li><a href="https://inematds.github.io/futuro2028/guia/" target="_blank" rel="noopener">Escalera 2028: descubre tu escalón entre AL1–AL5</a></li><li><a href="https://inematds.github.io/ia2028alerta/" target="_blank" rel="noopener">Alerta IA 2028: la IA que se mejora a sí misma</a></li></ul></article>
+<ul class="lk"><li><a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Escalera 2028: descubre tu escalón entre AL1–AL5</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/ia2028alerta/" target="_blank" rel="noopener">Alerta IA 2028: la IA que se mejora a sí misma</a></li></ul></article>
 <article class="hz"><p class="hz-ano">2030</p><h3>Las profesiones de quienes dirigen la IA</h3>
-<p class="prev"><span>Predicción</span> Bill Gates, en una entrevista con Decoder (The Verge), prevé una transición de unos 20 años con IA y robots. Habrá ganadores y perdedores. <em>Lectura del INEMA: 2030 queda al comienzo de esa transición, no al final.</em> <a href="https://inematds.github.io/revolucao-2-20/guia/" target="_blank" rel="noopener">Ver en la Revolución 2·20</a></p>
+<p class="prev"><span>Predicción</span> Bill Gates, en una entrevista con Decoder (The Verge), prevé una transición de unos 20 años con IA y robots. Habrá ganadores y perdedores. <em>Lectura del ARCKHÉ AI: 2030 queda al comienzo de esa transición, no al final.</em> <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Ver en la Revolución 2·20</a></p>
 <p><b>Qué puedes hacer:</b> asume un papel que la IA no puede cumplir por sí sola. Toma decisiones, revisa, enseña y responde por el resultado.</p>
-<ul class="lk"><li><a href="https://inematds.github.io/profissional-2030/" target="_blank" rel="noopener">Profesional 2030: consultor, auditor, mentor y entrenador de IA</a></li><li><a href="https://inematds.github.io/pha2030-aula/" target="_blank" rel="noopener">PHA 2030: prepara a personas y empresas para adoptar la IA</a></li><li><a href="https://inematds.github.io/revolucao-2-20/guia/" target="_blank" rel="noopener">Revolución 2·20: los plazos de Gates</a></li></ul></article>
+<ul class="lk"><li><a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/profissional-2030/" target="_blank" rel="noopener">Profesional 2030: consultor, auditor, mentor y entrenador de IA</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/pha2030-aula/" target="_blank" rel="noopener">PHA 2030: prepara a personas y empresas para adoptar la IA</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">Revolución 2·20: los plazos de Gates</a></li></ul></article>
 </div>
 </div></section>
 
@@ -678,9 +677,9 @@ function mostra(){
 <div class="bloco">
 <h3>Hipótesis y pronósticos</h3>
 <ul class="lista">
-<li><div><strong>2027 como etapa y el nivel AL6</strong><span>hipótesis del INEMA.</span></div></li>
+<li><div><strong>2027 como etapa y el nivel AL6</strong><span>hipótesis del ARCKHÉ AI.</span></div></li>
 <li><div><strong>2028 y 2030</strong><span>pronósticos de terceros, con el nombre de quien hizo cada pronóstico y la fecha en que lo hizo.</span></div></li>
-<li><div><strong>La relación año → nivel AL</strong><span>interpretación del INEMA a partir de la Escalera 2028.</span></div></li>
+<li><div><strong>La relación año → nivel AL</strong><span>interpretación del ARCKHÉ AI a partir de la Escalera 2028.</span></div></li>
 </ul>
 </div>
 </div>
@@ -692,7 +691,7 @@ function mostra(){
 <div class="duas">
 <div class="bloco">
 <h3>Antes de darle el control</h3>
-<p>Prueba el operador en un entorno simulado y observa qué haría. Eso propone <a href="https://inematds.github.io/skydive-ou-skynet/guia/" target="_blank" rel="noopener">¿Skydive o Skynet?</a> del INEMA.</p>
+<p>Prueba el operador en un entorno simulado y observa qué haría. Eso propone <a href="https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/" target="_blank" rel="noopener">¿Skydive o Skynet?</a> del ARCKHÉ AI.</p>
 </div>
 <div class="bloco">
 <h3>Lo que siempre debes revisar antes de autorizar</h3>
@@ -748,7 +747,7 @@ function mostra(){
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee el Roadmap 2027 de INEMA: https://inematds.github.io/roadmap2027/guia/es/
+<pre id="pedidoTxt">Lee el Roadmap 2027 de ARCKHÉ AI: https://linnoff88-dev.github.io/arckhe-roadmap2027/guia/es/
 Son 7 fases de la IA, de 2022 a 2027: Responde (2022), Produce (2023), Aprende sobre mi negocio (2024),
 Construye (2025), Trabaja (2026), Opera (diciembre de 2026) y Resuelve y mejora por tu cuenta (2027, hipótesis).
 
@@ -770,8 +769,8 @@ Las 7 preguntas:
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>¿Solo quieres ver tu resultado sin usar IA?</h3><p class="mut">Responde las <a href="#meuano">7 preguntas</a> en esta página. El resultado aparece al instante.</p></div>
-<div class="bloco"><h3>¿Dónde puedes descargarlo?</h3><p class="mut">Todo funciona en esta página sin instalar nada. Si usas la terminal, descarga el kit abierto y gratuito del repositorio <a href="https://github.com/inematds/roadmap2027" target="_blank" rel="noopener">github.com/inematds/roadmap2027</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/roadmap2027/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/inematds/roadmap2027/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
+<div class="bloco"><h3>¿Dónde puedes descargarlo?</h3><p class="mut">Todo funciona en esta página sin instalar nada. Si usas la terminal, descarga el kit abierto y gratuito del repositorio <a href="https://github.com/linnoff88-dev/arckhe-roadmap2027" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-roadmap2027</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/linnoff88-dev/arckhe-roadmap2027/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/linnoff88-dev/arckhe-roadmap2027/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -784,7 +783,7 @@ Las 7 preguntas:
 
 
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
-<style>.gv{--gv-a:var(--amb,var(--fill,#FACC15));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Entiende el proyecto<span class="gv-n">1</span><span class="gv-o">(en portugués)</span></h3><div class="gv-ex gv-1"><div class="gv-c"><button type="button" class="gv-v" data-id="o1Z4W34C-PM" aria-label="Ver: IA em 2027, 2028 e 2030: para onde vamos"><img src="https://i.ytimg.com/vi/o1Z4W34C-PM/hqdefault.jpg" alt="" loading="lazy"><span class="gv-p"></span></button><p class="gv-t">IA em 2027, 2028 e 2030: para onde vamos</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
+<style>.gv{--gv-a:var(--amb,var(--fill,#6C67BD));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Entiende el proyecto<span class="gv-n">1</span><span class="gv-o">(en portugués)</span></h3><div class="gv-ex gv-1"><div class="gv-c"><button type="button" class="gv-v" data-id="o1Z4W34C-PM" aria-label="Ver: IA em 2027, 2028 e 2030: para onde vamos"><img src="https://i.ytimg.com/vi/o1Z4W34C-PM/hqdefault.jpg" alt="" loading="lazy"><span class="gv-p"></span></button><p class="gv-t">IA em 2027, 2028 e 2030: para onde vamos</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
 <!-- VIDEOS:FIM -->
 </div></section>
 
@@ -799,7 +798,7 @@ Las 7 preguntas:
 <div class="numero"><b>14 de diciembre de 2026</b><span>OpenAI lanza Skydive, que puede ver la pantalla, hacer clic y escribir. Hasta aquí hemos llegado (fuente: OpenAI).</span></div>
 <div class="numero"><b>19 de 19</b><span>pruebas automáticas del kit superadas el 20 de diciembre de 2026, entre ellas la del cálculo de tu año y la del escalón que te saltaste.</span></div>
 </div>
-<p class="sub fonte">Fuentes: OpenAI, Anthropic, Wikipedia (en inglés) y TechTarget. Los enlaces están en cada tramo de la línea de tiempo y en <a href="https://github.com/inematds/roadmap2027/blob/main/LINHA.md" target="_blank" rel="noopener">LINHA.md</a> (en portugués). Predicciones: AI Futures Project (10 de noviembre de 2026) y Bill Gates (Decoder).</p>
+<p class="sub fonte">Fuentes: OpenAI, Anthropic, Wikipedia (en inglés) y TechTarget. Los enlaces están en cada tramo de la línea de tiempo y en <a href="https://github.com/linnoff88-dev/arckhe-roadmap2027/blob/main/LINHA.md" target="_blank" rel="noopener">LINHA.md</a> (en portugués). Predicciones: AI Futures Project (10 de noviembre de 2026) y Bill Gates (Decoder).</p>
 </div></section>
 
 
@@ -821,18 +820,18 @@ Las 7 preguntas:
 
 <section class="fecho"><div class="wrap">
 <h2>¿Y en qué año de la IA te quedaste?</h2>
-<p>El Roadmap 2027 es gratis en inema.club, directo en internet.</p>
+<p>El Roadmap 2027 es gratis en arckhe, directo en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-<p class="tresv"><a href="https://github.com/inematds/roadmap2027/blob/main/LINHA.md" target="_blank" rel="noopener">La línea de tiempo con las fuentes</a><a href="https://github.com/inematds/roadmap2027/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/inematds/roadmap2027" target="_blank" rel="noopener">El kit en GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-roadmap2027/blob/main/LINHA.md" target="_blank" rel="noopener">La línea de tiempo con las fuentes</a><a href="https://github.com/linnoff88-dev/arckhe-roadmap2027/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/linnoff88-dev/arckhe-roadmap2027" target="_blank" rel="noopener">El kit en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Roadmap 2027 · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/roadmap2027" target="_blank" rel="noopener">GitHub</a>
+    <span>Roadmap 2027 · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-roadmap2027" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-roadmap2027" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>
